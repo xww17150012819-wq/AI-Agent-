@@ -1,0 +1,13 @@
+storage:
+  database: mysql
+  object_store: minio
+  vector_store: elasticsearch
+  graph_store: sql
+models:
+  llm: {provider: openai_compatible, model: "qwen3:30b", base_url: "http://192.168.3.10:11434/v1"}
+  embedding: {provider: openai_compatible, model: "qwen3-embedding:8b", base_url: "http://192.168.3.10:11434/v1", dimensions: 4096}
+retrieval:
+  weights: {vector: 0.45, bm25: 0.30, graph: 0.25}
+  rrf_k: 60
+  graph_max_depth: 2
+  graph_max_nodes: 200

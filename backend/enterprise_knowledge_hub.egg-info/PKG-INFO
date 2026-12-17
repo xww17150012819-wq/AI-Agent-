@@ -1,0 +1,28 @@
+Metadata-Version: 2.4
+Name: enterprise-knowledge-hub
+Version: 0.1.0
+Requires-Python: >=3.10
+Requires-Dist: fastapi<1,>=0.115
+Requires-Dist: uvicorn[standard]<1,>=0.30
+Requires-Dist: sqlalchemy<3,>=2.0
+Requires-Dist: pydantic-settings<3,>=2.5
+Requires-Dist: python-multipart<1,>=0.0.12
+Requires-Dist: python-jose<4,>=3.3
+Requires-Dist: passlib<2,>=1.7
+Requires-Dist: httpx<1,>=0.27
+Requires-Dist: sse-starlette<3,>=2.1
+Requires-Dist: celery[redis]<6,>=5.4
+Requires-Dist: pymysql<2,>=1.1
+Requires-Dist: minio<8,>=7.2
+Requires-Dist: pypdf<7,>=5
+Requires-Dist: python-docx<2,>=1.1
+Requires-Dist: openpyxl<4,>=3.1
+Requires-Dist: python-pptx<2,>=1
+Requires-Dist: pymupdf<2,>=1.26
+Requires-Dist: rapidocr<4,>=3.10
+Requires-Dist: onnxruntime<2,>=1.23
+Provides-Extra: harness
+Requires-Dist: deepseek-harness-sdk; extra == "harness"
+Provides-Extra: dev
+Requires-Dist: pytest<9,>=8; extra == "dev"
+Requires-Dist: pytest-cov<6,>=5; extra == "dev"

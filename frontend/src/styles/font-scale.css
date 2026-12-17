@@ -1,0 +1,190 @@
+:root {
+  font-size: 20px;
+  --el-font-size-base: 18px;
+  --el-font-size-small: 16px;
+  --el-font-size-extra-small: 14px;
+  --el-component-size: 42px;
+  --el-component-size-large: 48px;
+  --el-component-size-small: 34px;
+}
+
+body { font-size: 18px; }
+.sidebar .el-menu-item { font-size: 17px; }
+.menu-group { font-size: 14px; }
+.sidebar-user { font-size: 16px; }
+.sidebar-user small { font-size: 14px; }
+.logo { font-size: 18px; }
+.topbar h3 { font-size: 22px; }
+.topbar div > span { font-size: 16px; }
+.page-head h2 { font-size: 28px; }
+.page-head p { font-size: 18px; }
+.el-button { font-size: 17px; }
+.el-tag { font-size: 15px; }
+.el-form-item__label { font-size: 17px; }
+.el-input__inner,
+.el-select__placeholder,
+.el-select__selected-item { font-size: 17px; }
+.el-textarea__inner { font-size: 17px; }
+.el-table { font-size: 17px; }
+.el-table th.el-table__cell { font-size: 17px; }
+.el-dialog__title,
+.el-drawer__title { font-size: 18px; }
+.el-tabs__item { font-size: 17px; }
+.el-alert__title { font-size: 16px; }
+.el-empty__description p { font-size: 17px; }
+.el-dropdown-menu__item,
+.el-select-dropdown__item,
+.el-cascader-node,
+.el-pagination,
+.el-checkbox,
+.el-radio,
+.el-descriptions__label,
+.el-descriptions__content,
+.el-message-box__message,
+ .el-notification__content { font-size: 17px; }
+.el-card__header { font-size: 17px; }
+.el-breadcrumb__inner { font-size: 15px; }
+
+/* 页面局部样式中的小字统一提升，确保所有模块都与原型字号一致 */
+.main p, .main span, .main label, .main button, .main th, .main td,
+.main small, .main em, .main input, .main textarea, .main select { font-size: 18px !important; }
+.main h3 { font-size: 20px !important; }
+.main h4 { font-size: 18px !important; }
+.main .description, .main .text-preview, .main .source-text, .main .chunk pre { font-size: 18px !important; }
+.main .el-icon { font-size: 20px; }
+.main .page-head h2, .main .hero h1 { font-size: 28px !important; }
+.main .hero p { font-size: 16px !important; }
+.main .chat .bubble { font-size: 15px !important; line-height: 1.7; }
+.main .chat .thinking, .main .chat .thinking span, .main .chat .thinking strong,
+.main .chat .source-title span, .main .chat .source-title em,
+.main .chat .sources span, .main .chat .answer-actions button { font-size: 12px !important; }
+.main .chat .thinking-list span, .main .chat .thinking-list strong,
+.main .chat .trace p, .main .chat .trace-step, .main .trace p,
+.main .trace .trace-step, .main .chat .el-input__inner { font-size: 13px !important; }
+.main .el-input__inner, .main .el-textarea__inner { font-size: 17px !important; }
+
+/* 系统应用按原型采用更紧凑的信息密度 */
+.main .apps-banner h2 { font-size: 20px !important; }
+.main .apps-banner p { font-size: 14px !important; }
+.main .apps-toolbar button, .main .apps-toolbar span { font-size: 14px !important; }
+.main .app-card h3 { font-size: 16px !important; }
+.main .app-card .description { font-size: 13px !important; }
+.main .app-card .tags span, .main .app-card h3 small, .main .app-card h3 em,
+.main .app-card .expand, .main .app-card footer a, .main .app-card footer span { font-size: 12px !important; }
+
+/* 知识资产参照原型使用信息密度更高的字号 */
+.main .stats small, .main .stats em { font-size: 12px !important; }
+.main .stats b { font-size: 24px !important; }
+.main .asset-toolbar h3 { font-size: 18px !important; }
+.main .asset-toolbar > div > span, .main .table-tip { font-size: 12px !important; }
+.main .asset-toolbar .filters .el-select .el-select__placeholder,
+.main .asset-toolbar .filters .el-select .el-select__placeholder span,
+.main .asset-toolbar .filters .el-select .el-select__selected-item,
+.main .asset-toolbar .filters .el-select .el-select__selected-item span { font-size: 12px !important; color: #8b96a8 !important; font-weight: 400 !important; }
+.main .asset-table th, .main .asset-table td { font-size: 14px !important; }
+.main .doc-cell b { font-size: 14px !important; }
+.main .file-kind-label { font-size: 11px !important; }
+.main .file-size { font-size: 10px !important; }
+.main .asset-table .asset-detail-button,
+.main .asset-table .asset-detail-button span { font-size: 14px !important; line-height: 1.2 !important; font-weight: 400 !important; }
+.main .doc-cell small, .main .asset-text, .main .tag-stack > span, .main .capabilities span,
+.main .status-pill, .main .date-text { font-size: 11px !important; }
+.main .detail-title h3 { font-size: 19px !important; }
+.main .detail-title p, .main .detail-metrics small, .main .image-head span,
+.main .image-gallery figcaption { font-size: 12px !important; }
+.main .detail-metrics b { font-size: 19px !important; }
+.main .toolbar span, .main .graph-meta, .main .vector, .main .chunk pre,
+.main .text-preview { font-size: 14px !important; }
+.main .asset-panel .el-tag, .main .asset-detail .el-tag { font-size: 10px !important; }
+.main .asset-detail .el-tabs__item { font-size: 11px !important; }
+.el-popper.asset-filter-popper .el-select-dropdown__item,
+.el-popper.asset-filter-popper .el-select-dropdown__item span,
+.asset-filter-popper .el-select-dropdown__item,
+.asset-filter-popper .el-select-dropdown__item span { font-size: 12px !important; color: #7f8b9d !important; font-weight: 400 !important; }
+
+/* 知识写入页面保持原型的紧凑表单与流水线信息密度 */
+.main .section-title h3, .main .pipeline-head h3 { font-size: 18px !important; }
+.main .section-title span, .main .mode-label small,
+.main .mode-copy small, .main .mode-copy em, .main .step-content small,
+.main .step-content em, .main .field-tip, .main .mode-error { font-size: 12px !important; }
+.main .mode-copy b, .main .step-content strong { font-size: 14px !important; }
+.main .el-upload__text, .main .el-upload__tip { font-size: 14px !important; }
+.main .ownership-card .el-form-item__label, .main .ownership-card .el-select__selected-item,
+.main .ownership-card .el-select__placeholder, .main .ownership-card .el-button { font-size: 14px !important; }
+.main .ownership-card .el-form-item__label,
+.main .ownership-card .el-form-item__label *,
+.main .ownership-card .el-select__selected-item,
+.main .ownership-card .el-select__selected-item span,
+.main .ownership-card .el-select__placeholder,
+.main .ownership-card .el-select__placeholder span,
+.main .ownership-card .el-select__input,
+.main .ownership-card .with-action .el-button,
+.main .ownership-card .with-action .el-button span,
+.main .ownership-card .mode-label,
+.main .ownership-card .mode-label > span { font-size: 14px !important; font-weight: 400 !important; }
+.main .ownership-card .mode-label > span { font-weight: 600 !important; }
+
+/* 权限管理按原型压缩统计、表格与配置区域 */
+.main .perm-head h2 { font-size: 24px !important; }
+.main .perm-head p { font-size: 13px !important; }
+.main .perm-stats b { font-size: 23px !important; }
+.main .perm-stats span { font-size: 12px !important; }
+.main .perm-panel .el-tabs__item { font-size: 15px !important; }
+.main .perm-panel .tab-toolbar > .el-button { height: 30px !important; min-height: 30px !important; padding: 0 12px !important; border-radius: 7px !important; font-size: 12px !important; font-weight: 500 !important; background: #edf4ff !important; border-color: #bed4f7 !important; color: #2564cb !important; box-shadow: none !important; }
+.main .perm-panel .tab-toolbar > .el-button:hover { background: #2564cb !important; border-color: #2564cb !important; color: #fff !important; box-shadow: 0 4px 10px rgba(37,100,203,.18) !important; }
+.main .perm-panel th, .main .perm-panel td { font-size: 13px !important; }
+.main .perm-panel .el-table th .cell,
+.main .perm-panel .el-table td .cell { font-size: 13px !important; }
+.main .perm-panel .role-item b, .main .perm-panel .role-item span,
+.main .perm-panel .role-item small, .main .perm-panel .account-item b,
+.main .perm-panel .account-item span { font-size: 12px !important; }
+.main .tab-toolbar h3, .main .role-detail h3, .main .permission-detail h3,
+.main .account-list h3 { font-size: 18px !important; }
+.main .tab-toolbar p, .main .role-detail > p, .main .permission-detail > p,
+.main .role-item span, .main .role-item small, .main .account-item span,
+.main .permission-tip, .main .scope-text { font-size: 13px !important; }
+.main .role-item b, .main .account-item b, .main .field-label,
+.main .permission-box b, .main .preview-box b { font-size: 15px !important; }
+.main .permission-detail .permission-box { gap: 9px !important; padding: 11px 13px !important; margin-bottom: 10px !important; border-radius: 8px !important; background: #fbfcfe !important; }
+.main .permission-detail .permission-box > b,
+.main .permission-detail .permission-box .project-empty,
+.main .permission-detail .permission-box .el-select__selected-item,
+.main .permission-detail .permission-box .el-select__selected-item span,
+.main .permission-detail .permission-box .el-select__placeholder,
+.main .permission-detail .permission-box .el-select__placeholder span,
+.main .permission-detail .permission-box > .el-button,
+.main .permission-detail .permission-box > .el-button span { font-size: 13px !important; font-weight: 400 !important; }
+.main .permission-detail .permission-box > b { color: #485970 !important; font-weight: 600 !important; }
+.main .permission-detail .permission-box .el-select { width: 140px !important; }
+.main .permission-detail .permission-box .el-select__wrapper { min-height: 30px !important; padding: 2px 9px !important; border-radius: 7px !important; }
+.main .permission-detail .permission-box > .el-button { height: 30px !important; min-height: 30px !important; padding: 0 11px !important; border-radius: 7px !important; color: #42638f !important; background: #f5f8fc !important; border-color: #d7e1ef !important; }
+.main .permission-detail .permission-box > .el-button:hover { color: #2564cb !important; background: #edf4ff !important; border-color: #aac6ef !important; }
+.main .permission-detail > h3 { font-size: 16px !important; }
+.main .permission-detail > h3 .el-tag,
+.main .permission-detail > h3 .el-tag span { height: 22px !important; padding: 0 6px !important; font-size: 11px !important; line-height: 20px !important; }
+.main .permission-detail > p { margin: 5px 0 13px !important; font-size: 13px !important; }
+.main .module-grid label, .main .permission-box label { font-size: 14px !important; }
+.main .role-select .el-select__selected-item,
+.main .role-select .el-select__placeholder,
+.main .permission-status,
+.main .permission-action { font-size: 12px !important; }
+.main .perm-panel .el-table .role-text { font-size: 13px !important; line-height: 1.35 !important; font-weight: 400 !important; }
+.main .status-switch > span { font-size: 12px !important; }
+.main .perm-panel .el-select__selected-item,
+.main .perm-panel .el-select__placeholder,
+.main .perm-panel .el-select__input,
+.main .perm-panel .el-input__inner { font-size: 13px !important; }
+
+/* 智能问答思考过程的展开/收起提示保持轻量 */
+.main .thinking > button > em { font-size: 12px !important; }
+
+/* 智能问答模式切换与问数指标 */
+.main .chat-mode { display:flex; align-items:center; gap:7px; padding:0 10px 12px; border-bottom:1px solid #edf1f6; }
+.main .chat-mode button { padding:7px 14px; border:1px solid #dfe7f3; border-radius:8px; background:#fff; color:#607089; font-size:13px !important; cursor:pointer; }
+.main .chat-mode button.active { border-color:#2d6ee8; background:#2d6ee8; color:#fff; box-shadow:0 4px 10px rgba(45,110,232,.16); }
+.main .chat-mode > span { margin-left:5px; color:#929daf; font-size:11px !important; }
+.main .metric-grid { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+.main .metric-grid > div { min-width:110px; padding:10px 13px; border:1px solid #deebfc; border-radius:9px; background:#f7faff; }
+.main .metric-grid b, .main .metric-grid span { display:block; }
+.main .metric-grid b { color:#2467d7; font-size:20px !important; }
+.main .metric-grid span { margin-top:3px; color:#7e8ba0; font-size:11px !important; }

@@ -1,0 +1,1 @@
+{"root":["./src/element-plus-shim.d.ts","./src/main.ts","./src/api/client.ts","./src/app.vue","./src/views/appsview.vue","./src/views/assetsview.vue","./src/views/chatview.vue","./src/views/graphview.vue","./src/views/ingestview.vue","./src/views/permissionsview.vue","./src/views/searchview.vue"],"version":"5.7.3"}

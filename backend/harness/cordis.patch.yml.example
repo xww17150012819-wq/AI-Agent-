@@ -1,0 +1,17 @@
+# Copy this provider row to:
+#   <KH_HARNESS_DSH_HOME>/cordis.patch.yml
+# It makes the local OpenAI-compatible Qwen endpoint available to all profiles.
+- insert:
+    - id: llm-pi-ai-local-openai
+      name: '@deepseek-ai/dsh-llm-pi-ai/provider'
+      config:
+        provider: local-openai
+        displayName: 本地 Qwen
+        apiKeyEnv: LOCAL_OPENAI_API_KEY
+        api: openai-completions
+        baseURL: http://192.168.3.10:11434/v1
+        compat:
+          supportsDeveloperRole: false
+          maxTokensField: max_tokens
+        models:
+          - id: qwen3:30b
