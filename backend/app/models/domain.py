@@ -225,3 +225,23 @@ class BehaviorEvent(Base):
     success: Mapped[bool] = mapped_column(Boolean, default=True)
     duration_ms: Mapped[int] = mapped_column(Integer, default=0)
     metadata_json: Mapped[dict] = mapped_column(JSON, default=dict)
+
+
+class Conversation(Base, TimestampMixin):
+    """A user-scoped multi-turn QA conversation."""
+    __tablename__ = "conversation"
+    id: Mapped[str] = mapped_column(String(64), primary_key=True, default=new_id)
+    tenant_id: Mapped[str] = mapped_column(String(32), default="default", index=True)
+    user_id: Mapped[str] = mapped_column(String(32), ForeignKey("user.id"), index=True)
+    title: Mapped[str] = mapped_column(String(200), default="新对话")
+
+
+class ConversationMessage(Base):
+    __tablename__ = "conversation_message"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=new_id)
+    conversation_id: Mapped[str] = mapped_column(String(64), ForeignKey("conversation.id", ondelete="CASCADE"), index=True)
+    user_id: Mapped[str] = mapped_column(String(32), ForeignKey("user.id"), index=True)
+    role: Mapped[str] = mapped_column(String(20))
+    content: Mapped[str] = mapped_column(Text, default="")
+    sources_json: Mapped[list] = mapped_column(JSON, default=list)
+    created_at: Mapped[datetime] = mapped_column(DateTime, default=utc_now, index=True)
